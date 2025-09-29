@@ -657,6 +657,9 @@ font-size: 20px;
     border: 1px solid var(--headingcolor) ;
     padding: 8px;
 }
+
+
+
 .follow div i:hover{
     color: var(--greenColor);
     border: 1px solid  var(--greenColor) ;
